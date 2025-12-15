@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaigonEyeCareApp</string>
+    <string name="home_title">Trang chủ</string>
+    <string name="book_appointment">Đặt lịch</string>
+    <string name="see_all">Xem tất cả</string>
+    <string name="featured_services">Dịch vụ</string>
+    <string name="facility_images">Hình ảnh cơ sở</string>
+    <string name="quick_booking">Đặt lịch nhanh</string>
+    <string name="branches">Chi nhánh</string>
+    <string name="contact">Liên hệ</string>
+    <string name="news_title">Tin tức</string>
+    <string name="feedback_header_title">Ý kiến của bạn rất quan trọng!</string>
+    <string name="feedback_header_desc">Chia sẻ trải nghiệm của bạn với chúng tôi</string>
+    <string name="feedback_count">Đánh giá từ khách hàng</string>
+    <string name="feedback_empty">Chưa có đánh giá nào</string>
+    <string name="feedback_service">Dịch vụ</string>
+    <string name="admin_reply">Phản hồi từ quản trị</string>
+    <string name="feedback_name">Họ và tên *</string>
+    <string name="feedback_email">Email</string>
+    <string name="feedback_rating">Đánh giá *</string>
+    <string name="feedback_content">Nội dung đánh giá *</string>
+    <string name="feedback_submit">Gửi đánh giá</string>
+    <string name="feedback_cancel">Hủy</string>
+    <!-- Profile -->
+    <string name="profile">Hồ sơ cá nhân</string>
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="my_appointments">Lịch hẹn của tôi</string>
+    <string name="feedback_title">Phản hồi</string>
+    <string name="settings">Cài đặt</string>
+    <string name="logout">Đăng xuất</string>
+</resources>
